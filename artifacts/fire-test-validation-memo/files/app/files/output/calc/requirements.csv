@@ -1,0 +1,42 @@
+document,clause_table_note,value_as_printed,binds
+User brief 10/10/2025,request,crossing times not sampled values; times to nearest minute; limits as they fall; every number with unit,memo reporting form
+User brief 10/10/2025,request,Word memo + short paragraph for Bianca,deliverable format
+User brief 10/10/2025,request,no new runs or tests; nothing asked of Red Butte or Ironwood; file server as of 10/10/2025,evidence basis
+CFDME_Validation_Procedure_rev2.pdf,§1,deviation requires written waiver signed by reviewing engineer and owner,any departure from procedure
+CFDME_Validation_Procedure_rev2.pdf,§3,E = S - D; S D E u_val in single line in that order; cite test report and run identifier; no yes/no,reporting form
+CFDME_Validation_Procedure_rev2.pdf,§4,u_num 4 min; u_inp 6 min; u_exp 5 min; u_val = sqrt(77) = 8.77 min reported 9 min,uncertainty
+CFDME_Validation_Procedure_rev2.pdf,§4 guardrails,independence of components; project tabulation in QA folder before u_val published,uncertainty
+CFDME_Validation_Procedure_rev2.pdf,§5,|E| <= 10% of D,acceptance criterion
+CFDME_Validation_Procedure_rev2.pdf,§5,compare |E| to u_val; sign of E discussed; reviewing engineer decides release/rework/other reference,secondary tests and decision
+CFDME_Validation_Procedure_rev2.pdf,§6,D from certified third-party report; client amendments need reissued -R1 report + calibration certificate + supersession statement,D selection
+CFDME_Validation_Procedure_rev2.pdf,§7,E119 validation does not validate wildfire claim; state (i)(ii)(iii),scope limitation
+CFDME_Validation_Procedure_rev2.pdf,§8,worked example D 120 min S 126 min E +6 min criterion 12 min u_val 9 min,method check
+CFDME_Validation_Procedure_rev2.pdf,§9,"CFD thermal analysis only. Fire-resistance rating certified separately by others.",stamp text
+RedButte_E119_test_report_20250924.pdf (RBFMT-25-0918),§1,average rise 139 degC (250 degF); single-point rise 181 degC (325 degF); earlier governs,criteria
+RedButte_E119_test_report_20250924.pdf,§2,3.05 m x 3.05 m specimen; leaves 50 mm; cavity 205 mm open air; overall 305 mm; siliceous; 9-gauge 3.8 mm truss ties 600 mm o.c. 25 mm embedment,assembly identity
+RedButte_E119_test_report_20250924.pdf,§3.4,initial ambient 21.0 degC,rise reference
+RedButte_E119_test_report_20250924.pdf,§5,average 163 min; single-point 118 min at TC-6; mean rise approx 96 degC at 118 min; D = 118 min,D and comparisons
+RedButte_E119_test_report_20250924.pdf,§7,calibration certificates RBFMT-CAL-25-0812-TC etc. in force on test date,u_exp / Bianca disposition
+Ironwood_certification_memo_20250929.pdf (IWFPE-CERT-25-0374),§1.2,certified geometry table; any deviation outside scope,assembly identity
+Ironwood_certification_memo_20250929.pdf,§3,1-hour (60 min) rating; 2-hour rung needs 120 min; short by 2 min,rating implication
+Ironwood_certification_memo_20250929.pdf,§4,rating change needs reissued lab report and new Ironwood certification; no other party may certify or restate,who may act
+Ironwood_certification_memo_20250929.pdf,§5.2,not a wildfire-performance statement,scope limitation
+OAS_wall_assembly_section.png (OAS-WA-305mm-DW rev A 09/15/2025),Detail A/B; tie schedule; material table,50/205/50 mm; 305 mm; 9-gauge 3.8 mm; 600 mm o.c.; 25 mm; k 1.4 W/m-K rho 2200 kg/m3 cp 900 J/kg-K; steel k 45 W/m-K,assembly identity
+OAS-WUI-01_revC.FCStd,Document.xml,1830 x 305 x 2745 mm; wythes 50 mm; cavity 205 mm; ties 3.8 mm 600 mm 25 mm,run geometry
+OAS-WUI-01_revD.FCStd,Document.xml,parapet 610 mm; total 3355 mm; coping 50 mm; overhang 25 mm; created 2025-10-09T16:00,revision check
+E119_companion_sim_results.csv,header,geometry OAS-WUI-01_revC; T_unexposed_max_C = single-point analog; T_unexposed_avg_C = mean surface analog; 1 min samples,S
+log.snappyHexMesh_20251009.txt,header,source geometry OAS-WUI-01_revC; hash a4f2c8b9...; 07:14:22-10:26:53 10/09/2025,geometry revision check
+CFDME-2025-041_SOW_signed_20251008.pdf,§2,Assembly = OAS-WUI-01_revC,geometry of record
+CFDME-2025-041_SOW_signed_20251008.pdf,§5,10/27/2025 confirmatory ASTM E119 test (client-commissioned); 11/07/2025 validation review (E ± u_val),schedule
+CFDME-2025-041_SOW_signed_20251008.pdf,§7,E119 not a wildfire survival prediction,scope
+CFDME-2025-041_SOW_signed_20251008.pdf,§8 and §10,ratings determination out of scope; superseding geometry revisions need change order,stamp/rating boundary
+CFDME_Modeling_Standards_Fire_rev4.pdf,§6,multi-region CHT; ties separate solid regions; refinement factor 4 at tie interfaces; temperature-dependent properties,rework location
+CFDME_Modeling_Standards_Fire_rev4.pdf,§7,validated status does not transfer across regimes,Phase 1 implications
+CFDME_Modeling_Standards_Fire_rev4.pdf,App. A,concrete k 1.4 W/(m*K) rho 2200 kg/m3 cp 900 J/(kg*K); steel k 45 rho 7850 cp 490; emissivity 0.90/0.25,inputs
+CFDME_Standards_Digest_rev1.pdf,§1,earlier of two criteria governs; not interpolation or average,governing criterion
+CFDME_Standards_Digest_rev1.pdf,§2/§4,E ± u_val then criterion in order; E119 validation not wildfire,reporting form
+CFDME_Units_SOP_rev2.pdf,§1-§2,every number carries unit; degC for E119 rise; min acceptable for E119 endurance; conversion table for US customary,units
+CFDME-2025-041_peer_review_checklist.docx,items 1-10,items 2-7 9 10 open,checklist disposition
+CFDME-2025-041_Phase1_report_revB.docx,§7 stub,S = 131 min,prediction check
+20251009_Rennert_revised_burn_data.eml + burn_data_original_vs_revised.csv,email,single-point 129 min revised; 2-hour figure; launch Friday,Bianca disposition
+CFDME-2025-041_change_order_log.xlsx,CO-001 CO-002,CO-002 mesh refinement wildfire cases 240/8 and 270/8 m/s,rework status

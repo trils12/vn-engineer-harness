@@ -1,0 +1,5 @@
+source,criterion,limit_rise_C,crossing_time_min_unrounded,crossing_time_min_nearest,first_sample_at_or_above_limit_min
+RBFMT-25-0918 test,single-point,181.0,118.0,118.0,n/a (1 Hz log)
+RBFMT-25-0918 test,average (nine-TC),139.0,163.0,163.0,n/a (1 Hz log)
+E119 companion run (revC),single-point (T_unexposed_max_C),181.0,130.94,131,131.0
+E119 companion run (revC),average (T_unexposed_avg_C),139.0,176.1,176,177.0
